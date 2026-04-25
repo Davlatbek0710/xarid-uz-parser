@@ -1,0 +1,111 @@
+[
+  {
+    "method": "GET",
+    "url": "https://xarid-api-trade.uzex.uz/Lib/GetRegions",
+    "path": "/Lib/GetRegions",
+    "query": "",
+    "req_headers": {
+      "language": "uz",
+      "sec-ch-ua-platform": "\"Windows\"",
+      "referer": "https://xarid.uzex.uz/",
+      "accept-language": "uz-UZ",
+      "sec-ch-ua": "\"Not:A-Brand\";v=\"99\", \"HeadlessChrome\";v=\"145\", \"Chromium\";v=\"145\"",
+      "sec-ch-ua-mobile": "?0",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+      "accept": "application/json",
+      "validation": "EuZkoTgA9YDulpG3hKsZiPbGOM5qa90bN7CyZZgJDn7WeFGndudVR3KpjLrK1eBLCHbk7TvFNcqdUYEbTh/OZxLeUe3jdcyu6HyvMkGHotbas7mGGG+LrOKRjC9OkHyAYjdTQot/j8EE3O6de3Dg5z/E5kSRVwDRa/LYTPIyHTc=",
+      "content-type": "application/json; charset=utf-8"
+    },
+    "post_data": null,
+    "status": 200,
+    "preview": "[{'id': 2, 'name': 'Андижанская область'}, {'id': 242, 'name': 'Бухарская область'}, {'id': 487, 'name': 'Джизакская область'}, {'id': 679, 'name': 'Кашкадарьинская область'}, {'id': 1008, 'name': 'Навоийская область'}, {'id': 1150, 'name': 'Наманганская область'}, {'id': 3049, 'name': 'Республика Каракалпакстан'}, {'id': 1413, 'name': 'Самаркандская область'}, {'id': 1692, 'name': 'Сурхандарьинск"
+  },
+  {
+    "method": "GET",
+    "url": "https://xarid-api-trade.uzex.uz/Info/GetCurrentIp",
+    "path": "/Info/GetCurrentIp",
+    "query": "",
+    "req_headers": {
+      "language": "uz",
+      "sec-ch-ua-platform": "\"Windows\"",
+      "referer": "https://xarid.uzex.uz/",
+      "accept-language": "uz-UZ",
+      "sec-ch-ua": "\"Not:A-Brand\";v=\"99\", \"HeadlessChrome\";v=\"145\", \"Chromium\";v=\"145\"",
+      "sec-ch-ua-mobile": "?0",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+      "accept": "application/json",
+      "validation": "eZKgAzB5QXF7UXG84G1gqL6YxRCIf5WrfDcRcj6XMWFzZ2fkXDZopniOD7JbA8mMyqV/pD6xMN0h6sI8+9/sc92EybvxSVbkjqRCgUX7C1v6YlwZwOZwZeY7sDG7LYCJxs/6sHClmpFDP/m4mlCGc0qLV7EHy3QKpTu6TbWFr7Q=",
+      "content-type": "application/json; charset=utf-8"
+    },
+    "post_data": null,
+    "status": 200,
+    "preview": "86.62.0.158"
+  },
+  {
+    "method": "GET",
+    "url": "https://xarid-api-trade.uzex.uz/Lib/GetPlangraphMonths",
+    "path": "/Lib/GetPlangraphMonths",
+    "query": "",
+    "req_headers": {
+      "language": "uz",
+      "sec-ch-ua-platform": "\"Windows\"",
+      "referer": "https://xarid.uzex.uz/",
+      "accept-language": "uz-UZ",
+      "sec-ch-ua": "\"Not:A-Brand\";v=\"99\", \"HeadlessChrome\";v=\"145\", \"Chromium\";v=\"145\"",
+      "sec-ch-ua-mobile": "?0",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+      "accept": "application/json",
+      "validation": "FY0SfWjUKxuI+rqnKpqBAYm+t8CFrCek9gFarsB6yUMCi+UdEiu09iCRhEONqV9tadPC86t9tRLnlLwNGfDTQHPI2AH6QKNQaZBsmyWdbPGnXFdPb4XDFHblq9Ci0oUWTXrP0GTekMKgIBLLA1xDenN6H82bWLrinKcZmp6UrRk=",
+      "content-type": "application/json; charset=utf-8"
+    },
+    "post_data": null,
+    "status": 200,
+    "preview": "[{'id': 1, 'name': 'Yanvar'}, {'id': 2, 'name': 'Fevral'}, {'id': 3, 'name': 'Mart'}, {'id': 4, 'name': 'Aprel'}, {'id': 5, 'name': 'May'}, {'id': 6, 'name': 'Iyun'}, {'id': 7, 'name': 'Iyul'}, {'id': 8, 'name': 'Avgust'}, {'id': 9, 'name': 'Sentyabr'}, {'id': 10, 'name': 'Oktyabr'}, {'id': 11, 'name': 'Noyabr'}, {'id': 12, 'name': 'Dekabr'}]"
+  },
+  {
+    "method": "GET",
+    "url": "https://xarid-api-trade.uzex.uz/Common/GetNews",
+    "path": "/Common/GetNews",
+    "query": "",
+    "req_headers": {
+      "language": "uz",
+      "sec-ch-ua-platform": "\"Windows\"",
+      "referer": "https://xarid.uzex.uz/",
+      "accept-language": "uz-UZ",
+      "sec-ch-ua": "\"Not:A-Brand\";v=\"99\", \"HeadlessChrome\";v=\"145\", \"Chromium\";v=\"145\"",
+      "sec-ch-ua-mobile": "?0",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+      "accept": "application/json",
+      "validation": "EJGPIvcczitmleQV5ZXTatxbyLYqb18Qu1BzP/DpSbI6WmrQJgaAV3kLPze1Z0WItkXGsnQF4/rjafkidy9Q+f75j0UK69kHwvvCcx4hJ6fCevP/B8azn3aXvZo7lZ9eUnJh28LW48mZaMO/DLTgwYs1VIO4rF0NIJtmXMk47sA=",
+      "content-type": "application/json; charset=utf-8"
+    },
+    "post_data": null,
+    "status": 200,
+    "preview": "[{'id': 445, 'created_date': '2026-02-23T16:00:17', 'content': 'Sunʼiy intellekt (AI Chat-bot)\\r\\n', 'file_path': 'files/user-files/2026/2/23', 'lang_id': 4, 'name': 'a59d921f-83ed-4459-8fc0-301181a210ff.pdf', 'ext': 'pdf'}, {'id': 443, 'created_date': '2026-02-23T15:55:59', 'content': 'Elektron to‘g‘ridan-to‘g‘ri xaridlarda shartnomalarni DIDOX tizimi orqali  imzolash imkoniyati ', 'file_path': '"
+  },
+  {
+    "method": "POST",
+    "url": "https://xarid-api-trade.uzex.uz/Common/GetDashboardSumCosts",
+    "path": "/Common/GetDashboardSumCosts",
+    "query": "",
+    "req_headers": {
+      "language": "uz",
+      "sec-ch-ua-platform": "\"Windows\"",
+      "referer": "https://xarid.uzex.uz/",
+      "accept-language": "uz-UZ",
+      "sec-ch-ua": "\"Not:A-Brand\";v=\"99\", \"HeadlessChrome\";v=\"145\", \"Chromium\";v=\"145\"",
+      "sec-ch-ua-mobile": "?0",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36",
+      "accept": "application/json",
+      "validation": "MJSiuCp+FMJz97jX7S/iPSjW4MDieVubqPyaRGJrP2/3lehI75NngYbGpm0ZqW0JWbImS27l/pWXxzbr8ndm2K592KjJ7BFWIXYY+p55iQv4tLs9ulwrQwY/nnABCoHgb/Vyd/YSm70K5jnOXlTs4TLqgLXO/emPlMLbZxKG1ss=",
+      "content-type": "application/json; charset=UTF-8"
+    },
+    "post_data": {
+      "year": 2024,
+      "month": null,
+      "region_Id": null
+    },
+    "status": 200,
+    "preview": "{'by_region_costs': [{'territorial_name': 'Namangan viloyati', 'sum_cost': 374.94, 'system_name': 'Электронный магазин', 'system_id': 2}, {'territorial_name': 'Qoraqalpog`iston Respublikasi', 'sum_cost': 55.1, 'system_name': 'Электронный магазин', 'system_id': 2}, {'territorial_name': 'Xorazm viloyati', 'sum_cost': 196.82, 'system_name': 'Национальный магазин', 'system_id': 3}, {'territorial_name'"
+  }
+]
